@@ -3,8 +3,8 @@
  "price_status": "오늘 종가",
  "live": {
   "date": "2026-11-13",
-  "time": "마감",
-  "value": 9175900
+  "time": "16:14",
+  "value": 9176553
  },
  "strategy": "④ 듀얼 모멘텀 (월 1회)",
  "start_cash": 10000000,
@@ -12,9 +12,9 @@
  "monthly_deposit": 300000,
  "deposit_count": 1,
  "next_deposit": "12/01(화)",
- "value": 9169761,
+ "value": 9176553,
  "cash": 0,
- "return_pct": -10.97,
+ "return_pct": -10.91,
  "next_rebalance": "12/01(화)",
  "history": [
   {
@@ -131,7 +131,7 @@
   },
   {
    "date": "2026-11-13",
-   "value": 9175900
+   "value": 9223408
   }
  ],
  "holidays": {
@@ -414,9 +414,9 @@
    "sector": "보험",
    "qty": "1.4756",
    "avg_price": 677707,
-   "price": 786998,
-   "value": 1161295,
-   "change_pct": 16.13,
+   "price": 787919,
+   "value": 1162653,
+   "change_pct": 16.26,
    "weight": 12.7
   },
   {
@@ -424,9 +424,9 @@
    "sector": "보험",
    "qty": "2.2544",
    "avg_price": 443572,
-   "price": 496032,
-   "value": 1118254,
-   "change_pct": 11.83,
+   "price": 496612,
+   "value": 1119562,
+   "change_pct": 11.96,
    "weight": 12.2
   },
   {
@@ -444,9 +444,9 @@
    "sector": "AI",
    "qty": "1.3997",
    "avg_price": 714445,
-   "price": 697828,
-   "value": 976750,
-   "change_pct": -2.33,
+   "price": 698644,
+   "value": 977892,
+   "change_pct": -2.21,
    "weight": 10.7
   },
   {
@@ -454,9 +454,9 @@
    "sector": "방산",
    "qty": "3.4947",
    "avg_price": 268178,
-   "price": 264668,
-   "value": 924937,
-   "change_pct": -1.31,
+   "price": 264977,
+   "value": 926018,
+   "change_pct": -1.19,
    "weight": 10.1
   },
   {
@@ -464,9 +464,9 @@
    "sector": "방산",
    "qty": "1.0962",
    "avg_price": 854933,
-   "price": 806025,
-   "value": 883588,
-   "change_pct": -5.72,
+   "price": 806968,
+   "value": 884621,
+   "change_pct": -5.61,
    "weight": 9.6
   },
   {
@@ -494,9 +494,9 @@
    "sector": "반도체",
    "qty": "0.6991",
    "avg_price": 1430395,
-   "price": 1065343,
-   "value": 744781,
-   "change_pct": -25.52,
+   "price": 1066588,
+   "value": 745652,
+   "change_pct": -25.43,
    "weight": 8.1
   },
   {
@@ -507,7 +507,7 @@
    "price": 252000,
    "value": 664809,
    "change_pct": -4.18,
-   "weight": 7.3
+   "weight": 7.2
   }
  ],
  "trades": [
