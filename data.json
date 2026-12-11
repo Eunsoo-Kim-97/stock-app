@@ -1,10 +1,10 @@
 {
- "updated": "12/10 21:42",
- "price_status": "오늘 종가",
+ "updated": "12/11 14:56",
+ "price_status": "장중 가격",
  "live": {
-  "date": "2026-12-10",
-  "time": "마감",
-  "value": 9546001
+  "date": "2026-12-11",
+  "time": "14:56",
+  "value": 9407332
  },
  "strategy": "④ 듀얼 모멘텀 (월 1회)",
  "start_cash": 10000000,
@@ -12,9 +12,9 @@
  "monthly_deposit": 300000,
  "deposit_count": 2,
  "next_deposit": "01/04(월)",
- "value": 9546001,
+ "value": 9406363,
  "cash": 1355575,
- "return_pct": -9.94,
+ "return_pct": -11.26,
  "next_rebalance": "01/04(월)",
  "history": [
   {
@@ -443,6 +443,10 @@
    {
     "date": "2026-12-10",
     "value": 8289219
+   },
+   {
+    "date": "2026-12-11",
+    "value": 7874889
    }
   ],
   "sp500": [
@@ -629,6 +633,10 @@
    {
     "date": "2026-12-09",
     "value": 9869815
+   },
+   {
+    "date": "2026-12-10",
+    "value": 9582209
    }
   ]
  },
@@ -638,80 +646,80 @@
    "sector": "AI",
    "qty": "4.8322",
    "avg_price": 200159,
-   "price": 294000,
-   "value": 1420658,
-   "change_pct": 46.88,
-   "weight": 14.9
+   "price": 280000,
+   "value": 1353007,
+   "change_pct": 39.89,
+   "weight": 14.4
   },
   {
    "name": "버크셔해서웨이",
    "sector": "보험",
    "qty": "1.5152",
    "avg_price": 679796,
-   "price": 755155,
-   "value": 1144209,
-   "change_pct": 11.09,
-   "weight": 12.0
+   "price": 748834,
+   "value": 1134631,
+   "change_pct": 10.16,
+   "weight": 12.1
   },
   {
    "name": "처브",
    "sector": "보험",
    "qty": "2.3152",
    "avg_price": 444873,
-   "price": 491712,
-   "value": 1138432,
-   "change_pct": 10.53,
-   "weight": 11.9
+   "price": 486785,
+   "value": 1127025,
+   "change_pct": 9.42,
+   "weight": 12.0
   },
   {
    "name": "RTX",
    "sector": "방산",
    "qty": "3.6054",
    "avg_price": 268265,
-   "price": 271702,
-   "value": 979596,
-   "change_pct": 1.28,
-   "weight": 10.3
+   "price": 272028,
+   "value": 980770,
+   "change_pct": 1.4,
+   "weight": 10.4
   },
   {
    "name": "록히드마틴",
    "sector": "방산",
    "qty": "1.133",
    "avg_price": 853651,
-   "price": 821647,
-   "value": 930942,
+   "price": 821651,
+   "value": 930946,
    "change_pct": -3.75,
-   "weight": 9.8
+   "weight": 9.9
   },
   {
    "name": "DB손해보험",
    "sector": "보험",
    "qty": "5.3023",
    "avg_price": 182412,
-   "price": 169400,
-   "value": 898210,
-   "change_pct": -7.13,
-   "weight": 9.4
+   "price": 164200,
+   "value": 870638,
+   "change_pct": -9.98,
+   "weight": 9.3
   },
   {
    "name": "마이크로소프트",
    "sector": "AI",
    "qty": "1.4484",
    "avg_price": 711137,
-   "price": 605047,
-   "value": 876347,
-   "change_pct": -14.92,
-   "weight": 9.2
+   "price": 586789,
+   "value": 849903,
+   "change_pct": -17.49,
+   "weight": 9.0
   },
   {
    "name": "테슬라",
    "sector": "2차전지",
    "qty": "1.7391",
    "avg_price": 560207,
-   "price": 461188,
-   "value": 802033,
-   "change_pct": -17.68,
-   "weight": 8.4
+   "price": 462243,
+   "value": 803867,
+   "change_pct": -17.49,
+   "weight": 8.5
   }
  ],
  "trades": [
