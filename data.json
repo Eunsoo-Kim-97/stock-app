@@ -1,10 +1,10 @@
 {
- "updated": "12/21 13:49",
- "price_status": "장중 가격",
+ "updated": "12/21 15:40",
+ "price_status": "오늘 종가",
  "live": {
   "date": "2026-12-21",
-  "time": "13:49",
-  "value": 9559398
+  "time": "마감",
+  "value": 9564912
  },
  "strategy": "④ 듀얼 모멘텀 (월 1회)",
  "start_cash": 10000000,
@@ -12,9 +12,9 @@
  "monthly_deposit": 300000,
  "deposit_count": 2,
  "next_deposit": "01/04(월)",
- "value": 9557870,
+ "value": 9565934,
  "cash": 1355575,
- "return_pct": -9.83,
+ "return_pct": -9.76,
  "next_rebalance": "01/04(월)",
  "history": [
   {
@@ -232,6 +232,10 @@
   {
    "date": "2026-12-18",
    "value": 9421950
+  },
+  {
+   "date": "2026-12-21",
+   "value": 9564912
   }
  ],
  "holidays": {
@@ -494,7 +498,7 @@
    },
    {
     "date": "2026-12-21",
-    "value": 8124832
+    "value": 8198366
    }
   ],
   "sp500": [
@@ -718,9 +722,9 @@
    "sector": "AI",
    "qty": "4.8322",
    "avg_price": 200159,
-   "price": 289000,
-   "value": 1396497,
-   "change_pct": 44.39,
+   "price": 290000,
+   "value": 1401329,
+   "change_pct": 44.88,
    "weight": 14.6
   },
   {
@@ -728,9 +732,9 @@
    "sector": "보험",
    "qty": "1.5152",
    "avg_price": 679796,
-   "price": 767793,
-   "value": 1163357,
-   "change_pct": 12.94,
+   "price": 767937,
+   "value": 1163575,
+   "change_pct": 12.97,
    "weight": 12.2
   },
   {
@@ -738,9 +742,9 @@
    "sector": "보험",
    "qty": "2.3152",
    "avg_price": 444873,
-   "price": 472480,
-   "value": 1093904,
-   "change_pct": 6.21,
+   "price": 472568,
+   "value": 1094109,
+   "change_pct": 6.23,
    "weight": 11.4
   },
   {
@@ -748,9 +752,9 @@
    "sector": "방산",
    "qty": "3.6054",
    "avg_price": 268265,
-   "price": 268781,
-   "value": 969065,
-   "change_pct": 0.19,
+   "price": 268832,
+   "value": 969247,
+   "change_pct": 0.21,
    "weight": 10.1
   },
   {
@@ -758,9 +762,9 @@
    "sector": "2차전지",
    "qty": "1.7391",
    "avg_price": 560207,
-   "price": 524144,
-   "value": 911516,
-   "change_pct": -6.44,
+   "price": 524242,
+   "value": 911687,
+   "change_pct": -6.42,
    "weight": 9.5
   },
   {
@@ -768,9 +772,9 @@
    "sector": "방산",
    "qty": "1.133",
    "avg_price": 853651,
-   "price": 801094,
-   "value": 907654,
-   "change_pct": -6.16,
+   "price": 801244,
+   "value": 907825,
+   "change_pct": -6.14,
    "weight": 9.5
   },
   {
@@ -778,9 +782,9 @@
    "sector": "보험",
    "qty": "5.3023",
    "avg_price": 182412,
-   "price": 167400,
-   "value": 887605,
-   "change_pct": -8.23,
+   "price": 167800,
+   "value": 889726,
+   "change_pct": -8.01,
    "weight": 9.3
   },
   {
@@ -788,9 +792,9 @@
    "sector": "AI",
    "qty": "1.4484",
    "avg_price": 711137,
-   "price": 602526,
-   "value": 872697,
-   "change_pct": -15.27,
+   "price": 602639,
+   "value": 872860,
+   "change_pct": -15.26,
    "weight": 9.1
   }
  ],
